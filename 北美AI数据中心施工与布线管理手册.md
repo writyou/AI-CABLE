@@ -315,6 +315,10 @@ NVIDIA 的 GB200 SuperPOD 参考架构分别描述 NVLink、计算、存储与�
 
 液冷机柜仍可能有需要空气冷却的电源、网络或其他部件。不得以“液冷”为理由取消厂家要求的气流与环境条件。机柜朝向按实际设备进出风及接口方向确认，不能只看端口在哪一面。
 
+**注——配线区机柜宽度口径（2026-11-22 核查补注）：** 本章此前未写机柜宽度数值。现行 ANSI/TIA-942-C 要求 MDA、HDA、IDA 等配线区机柜最小宽 800 mm，以容纳高密度配线与两侧理线空间；选柜与排布仍以项目批准文件为准，项目文件口径低于此值时须在设计核对阶段提出，不得默认按窄柜排布施工。
+
+*Note — Cabinet width for distribution areas (checked and added 2026-11-22): this chapter previously stated no cabinet width. The current ANSI/TIA-942-C requires cabinets in the MDA, HDA and IDA distribution areas to be at least 800 mm wide, to fit high-density cabling and cable management on both sides. Project-approved documents still govern cabinet selection and layout; if a project document specifies less, raise it at design review — do not lay out narrow cabinets by default.*
+
 ### 6.2 机柜定位 SOP
 
 **输入：** 批准坐标图、设备搬运手册、重量／重心资料及搬运方案。
