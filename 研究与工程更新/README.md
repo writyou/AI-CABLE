@@ -11,6 +11,20 @@
 2. 下方为10月9、16、23日三期的去重摘要和原始链接，便于查阅。
 3. 正式施工、清洁、芯序、损耗预算及回环流程仍以项目批准文件和准确型号文档为准。
 
+## 2026-12-18｜802.3dj转正式标准，排除“假物理故障”
+
+| 资料 | 资料日期/状态 | 工程价值与重点 |
+|---|---|---|
+| [IEEE 802.3dj-2026获批](https://www.ieee802.org/3/B400G/email/msg02026.html) | 2026-12-09，正式标准批准 | D3.x草案转为历史记录；按准确PMD、FEC和management参数更新引用，不从总速率推断MPO芯数或breakout。 |
+| [Cumulus Linux 5.19.1 release notes](https://docs.nvidia.com/networking-ethernet-software/cumulus-linux/Whats-New/rn/) | 2026-12-18核验，产品实现 | breakout、transceiver control service、LOOPBACK_DISABLED/Post-FEC等问题可能伪装成线缆/模块故障。 |
+| [Spectrum-X v2.4.1 LTS U1](https://networking-docs.nvidia.com/software/spectrumx-solution-stack) | 2026-12，验证组合 | 同时核对CX-8、DOCA、BlueField bundle、Network Operator、Minerva与NOS；不是Dell任意SKU通用清单。 |
+| [VIAVI B4 800G OSFP测试平台](https://www.viavisolutions.com/en-us/literature/b4-800g-8-port-appliance-data-sheet-en.pdf) | 2026-12，测试产品 | 把物理OSFP、logical subport、lane、FEC、AN/LT、pre/post-FEC和DOM一起记录。 |
+| [Dell DSA-2026-549](https://www.dell.com/support/kbdoc/en-us/000543069) | 2026-12-15，OEM安全通告 | 升级后异常先区分BMC/DPU/PCIe/carrier/VF；不得把CX5/6/BF2公告泛化到CX7/8或GB300。 |
+
+详细分析与现场检查顺序见：[2026-12-18详细周报](2026-12-18.md)。
+
+English: IEEE 802.3dj-2026 is approved. Separate physical MPO/OSFP faults from breakout configuration, transceiver services, validated-stack mismatches, firmware changes, and GPU/RDMA software paths.
+
 ## 2026-10-09｜从物理链路扩展到DPU/NVLink控制面
 
 | 资料 | 资料日期/状态 | 工程价值与重点 |
