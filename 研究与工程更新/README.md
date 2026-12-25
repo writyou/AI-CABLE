@@ -1,12 +1,13 @@
 # 研究与工程更新索引
 
-编者：SHENGDONG WU｜更新：2026-12-18  
+编者：SHENGDONG WU｜更新：2026-12-25  
 © 2026 SHENGDONG WU，保留所有权利。
 
 本目录保存公开资料的原创工程摘要，不改变主手册的施工标准。所有结论均有日期和产品边界；原始链接可能更新，实施前复核。按主题归并重复内容，不把草案、产品计划或案例当作通用验收标准。
 
 ## 阅读顺序
 
+最新：[2026-12-25 详细周报](2026-12-25.md)：ConnectX-8 计数器与 BMC 测温修复、NICo v2.4、DGX OS 8.1.1 版本排查。
 1. [2026-12-18详细版](2026-12-18.md)：802.3dj正式状态、Cumulus链路假故障、Spectrum-X版本矩阵与800G测试。
 2. [2026-10-30详细版](2026-10-30.md)：光模块遥测、Minerva ORR、Cumulus状态一致性、SUE-T。
 3. 下方保留10月9、16、23日三期去重摘要；正式施工、清洁、芯序、损耗预算及回环仍以项目批准文件和准确型号文档为准。
@@ -19,7 +20,7 @@
 | [Cumulus Linux 5.19.1 release notes](https://docs.nvidia.com/networking-ethernet-software/cumulus-linux/Whats-New/rn/) | 2026-12-18核验，产品实现 | breakout、transceiver control service、LOOPBACK_DISABLED/Post-FEC等问题可能伪装成线缆/模块故障。 |
 | [Spectrum-X v2.4.1 LTS U1](https://networking-docs.nvidia.com/software/spectrumx-solution-stack) | 2026-12，验证组合 | 同时核对CX-8、DOCA、BlueField bundle、Network Operator、Minerva与NOS；不是Dell任意SKU通用清单。 |
 | [VIAVI B4 800G OSFP测试平台](https://www.viavisolutions.com/en-us/literature/b4-800g-8-port-appliance-data-sheet-en.pdf) | 2026-12，测试产品 | 把物理OSFP、logical subport、lane、FEC、AN/LT、pre/post-FEC和DOM一起记录。 |
-| [Dell DSA-2026-549](https://www.dell.com/support/kbdoc/en-us/000543069) | 2026-12-15，OEM安全通告 | 升级后异常先区分BMC/DPU/PCIe/carrier/VF；不得把CX5/6/BF2公告泛化到CX7/8或GB300。 |
+| [Dell DSA-2026-549](https://www.dell.com/support/kbdoc/en-us/000543069) | 2026-12-15，OEM安全通告 | 2026-12-25 勘误：此前的 CVE 对应关系及型号推断已撤回；需核对 Dell 正文，不据此升级。 |
 
 详细分析与现场检查顺序见：[2026-12-18详细周报](2026-12-18.md)。
 
